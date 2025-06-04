@@ -155,6 +155,7 @@ textarea {
 body,
 html {
 	overflow-x: hidden;
+	scroll-behavior: smooth;
 }
 
 body {
@@ -3549,7 +3550,7 @@ ul.list-icons li i {
 	top               : 0;
 	right             : 0;
 	left              : 0;
-	background        : #ffffff;
+	background        : #efe554;
 	-webkit-animation : fadeInDown 1s ease-in-out;
 	animation         : fadeInDown 1s ease-in-out;
 	-webkit-box-shadow: 0 2px 4px rgba(3, 27, 78, 0.1);
@@ -3669,7 +3670,7 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 
 	.navbar-sticky,
 	.navbar.navbar-fixed {
-		background        : #ffffff;
+		background        : #efe554;
 		-webkit-box-shadow: none;
 		box-shadow        : none;
 	}
@@ -9030,14 +9031,14 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 	font-size     : 21px;
 	line-height   : 29px;
 	text-transform: capitalize;
-	margin-bottom : 45px;
+	margin-bottom : 25px;
 	color         : #1b1a1a;
 }
 
 .features .feature-panel .feature-content p {
 	text-align   : center;
 	font-family  : "Roboto", sans-serif;
-	font-size    : 14px;
+	font-size    : 16px;
 	line-height  : 24px;
 	margin-bottom: 20px;
 	color        : #9b9b9b;
@@ -10817,6 +10818,29 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 	background-color     : #ffffff;
 }
 
+.cases-clients2 {
+	padding-top: 60px;
+	padding-bottom: 25px;
+	background-image: url("../images/background/pattern.png");
+	background-attachment: fixed;
+}
+
+.cases-clients2 .cases-standard {
+	padding-bottom: 0;
+	padding-top: 0;
+}
+
+.cases-clients2 .cases-standard .carousel .work-item {
+	-webkit-box-shadow: none;
+	box-shadow: none;
+}
+
+.cases-clients2.cases-clients-2 {
+	background-image: unset;
+	background-attachment: unset;
+	background-color: #ffffff;
+}
+
 @media only screen and (max-width: 991px) {
 	.client {
 		margin-bottom: 20px;
@@ -12236,7 +12260,7 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 
 .services-bar .services-bar-card {
 	height            : 125px;
-	padding           : 0 30px;
+	padding           : 0 15px;
 	display           : -webkit-box;
 	display           : -ms-flexbox;
 	display           : flex;
@@ -12313,7 +12337,7 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 	font-family       : "Roboto", sans-serif;
 	font-weight       : 400;
 	font-size         : 14px;
-	line-height       : 33px;
+	line-height       : 15px;
 	color             : #9b9b9b;
 	text-transform    : capitalize;
 	margin-bottom     : 0;
@@ -12326,7 +12350,7 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 	font-family       : "Rubik", sans-serif;
 	font-weight       : 500;
 	font-size         : 18px;
-	line-height       : 25px;
+	line-height       : 15px;
 	color             : #1b1a1a;
 	text-transform    : capitalize;
 	margin-bottom     : 0;
@@ -12337,6 +12361,9 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 
 .services-bar .services-bar-card .thumb-body h3 a {
 	color: #1b1a1a;
+	font-size: 14px;
+	line-height: 5px;
+	text-transform: uppercase;
 }
 
 /*--------------------------------
@@ -12866,14 +12893,14 @@ ul.dropdown-menu>li.has-dropdown>a:before {
 }
 
 .footer-copyright {
-	padding    : 33px 0 40px;
+	padding    : 10px 10px 10px;
 	font-size  : 13px;
 	font-family: "Rubik", sans-serif;
 	color      : #9b9b9b;
 }
 
 .footer-copyright .copyright {
-	margin-bottom: 15px;
+	margin-bottom: 0px;
 }
 
 .footer-copyright .module-social {
